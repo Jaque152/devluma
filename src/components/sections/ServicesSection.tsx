@@ -66,13 +66,13 @@ image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=500&h=400
           </div>
 
           {/* Columna de tarjetas - Acordeón horizontal */}
-          <div className="flex gap-4 h-[400px] animate-fade-in-right">
+          <div className="flex flex-col md:flex-row gap-4 h-auto md:h-[400px] animate-fade-in-right">
             {services.map((service, index) => (
               <Link
                 key={service.key}
                 href={service.link}
-                className={`relative overflow-hidden rounded-2xl cursor-pointer transition-all duration-500 ease-in-out flex items-end group ${
-                  activeIndex === index ? 'flex-[3]' : 'flex-[1]'
+                className={`relative min-w-0 h-36 md:h-auto overflow-hidden rounded-2xl cursor-pointer transition-all duration-500 ease-in-out flex items-end group ${
+                  activeIndex === index ? 'md:flex-[3]' : 'md:flex-[1]'
                 }`}
                 onMouseEnter={() => setActiveIndex(index)}
               >
@@ -95,7 +95,7 @@ image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=500&h=400
                     <div className="w-10 h-10 bg-tecvox-blue rounded-lg flex items-center justify-center text-white">
                       {service.icon}
                     </div>
-                    <h3 className="text-white font-bold text-lg whitespace-nowrap">
+                    <h3 className="min-w-0 text-white font-bold text-lg break-words">
                       {service.title}
                     </h3>
                   </div>

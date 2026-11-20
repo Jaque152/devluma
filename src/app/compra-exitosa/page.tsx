@@ -1,12 +1,12 @@
 'use client'
 
-import React, { useEffect, useState } from 'react'
+import React, { Suspense, useEffect, useState } from 'react'
 import Link from 'next/link'
 import { useLanguage } from '@/contexts/LanguageContext'
 import { useSearchParams } from 'next/navigation'
 import { FaCheckCircle, FaArrowRight, FaShoppingBag, FaReceipt } from 'react-icons/fa'
 
-export default function CompraExitosaPage() {
+function CompraExitosaContent() {
   const { t, language } = useLanguage()
   const searchParams = useSearchParams()
   const transactionId = searchParams.get('transactionId') || 'N/A'
@@ -100,5 +100,13 @@ export default function CompraExitosaPage() {
         </div>
       </div>
     </section>
+  )
+}
+
+export default function CompraExitosaPage() {
+  return (
+    <Suspense fallback={null}>
+      <CompraExitosaContent />
+    </Suspense>
   )
 }

@@ -1,8 +1,6 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
 
 :root {
   --tecvox-black: #0a0a0a;
@@ -15,12 +13,6 @@
   --tecvox-gray: #9ca3af;
   --tecvox-gray-light: #d1d5db;
   --tecvox-white: #f8fafc;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
 }
 
 html {
