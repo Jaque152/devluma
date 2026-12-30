@@ -17,7 +17,7 @@ interface CurrencyContextType {
 
 const CurrencyContext = createContext<CurrencyContextType | undefined>(undefined)
 const CACHE_DURATION = 4 * 60 * 60 * 1000
-const CACHE_KEY = 'tecvox_exchange_rate'
+const CACHE_KEY = 'devluma_exchange_rate'
 
 export function CurrencyProvider({ children }: { children: React.ReactNode }) {
   const { language } = useLanguage()

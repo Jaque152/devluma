@@ -22,11 +22,11 @@ export default function HomePage() {
       <div id="valores">
         <ValuesSection />
       </div>
+      <OfferSection />
       <div id="equipo">
         <CommitmentSection />
       </div>
       <CTASection />
-      <OfferSection />
       <div id="contacto">
         <ContactForm />
       </div>

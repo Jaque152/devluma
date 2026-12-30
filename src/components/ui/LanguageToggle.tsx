@@ -4,12 +4,12 @@ import React from 'react'
 import { useLanguage } from '@/contexts/LanguageContext'
 
 export default function LanguageToggle() {
-  const { language, t, toggleLanguage } = useLanguage()
+  const { t, toggleLanguage } = useLanguage()
 
   return (
     <button
       onClick={toggleLanguage}
-      className="px-3 py-1 rounded-md bg-tecvox-blue/20 border border-tecvox-blue/30 text-tecvox-blue-accent hover:bg-tecvox-blue/30 transition-all duration-300 text-sm font-semibold"
+      className="h-9 sm:h-10 px-3.5 rounded-full bg-luma-white border border-luma-ink/20 text-luma-ink hover:bg-luma-ink hover:text-luma-paper hover:border-luma-ink transition-colors duration-250 text-[11px] font-bold uppercase tracking-[0.16em] cursor-pointer"
       aria-label="Toggle language"
     >
       {t.header.language}

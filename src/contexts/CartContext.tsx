@@ -34,7 +34,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   const [items, setItems] = useState<CartItem[]>([])
 
   useEffect(() => {
-    const savedCart = localStorage.getItem('tecvox-cart')
+    const savedCart = localStorage.getItem('devluma-cart')
     if (savedCart) {
       try {
         setItems(JSON.parse(savedCart))
@@ -45,7 +45,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   }, [])
 
   useEffect(() => {
-    localStorage.setItem('tecvox-cart', JSON.stringify(items))
+    localStorage.setItem('devluma-cart', JSON.stringify(items))
   }, [items])
 
   const addItem = useCallback((newItem: Omit<CartItem, 'cartItemId'>) => {

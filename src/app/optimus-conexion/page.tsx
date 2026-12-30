@@ -1,15 +1,13 @@
 'use client'
 
 import React, { useState } from 'react'
-import Link from 'next/link'
 import Image from 'next/image'
 import { useLanguage } from '@/contexts/LanguageContext'
-import { HiMail, HiPhone, HiUser } from 'react-icons/hi'
-import { FaPaperPlane, FaArrowRight } from 'react-icons/fa'
+import { HiArrowUpRight } from 'react-icons/hi2'
 import toast from 'react-hot-toast'
 
 export default function OptimusConexionPage() {
-  const { t, language } = useLanguage()
+  const { language } = useLanguage()
   const [formData, setFormData] = useState({
     nombre: '',
     telefono: '',
@@ -26,7 +24,7 @@ export default function OptimusConexionPage() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    
+
     const newErrors: Record<string, string> = {}
     if (!formData.nombre.trim()) newErrors.nombre = language === 'en' ? 'Required' : 'Campo requerido'
     if (!formData.telefono.trim()) newErrors.telefono = language === 'en' ? 'Required' : 'Campo requerido'
@@ -36,7 +34,7 @@ export default function OptimusConexionPage() {
       newErrors.email = language === 'en' ? 'Invalid email' : 'Email inválido'
     }
     if (!formData.mensaje.trim()) newErrors.mensaje = language === 'en' ? 'Required' : 'Campo requerido'
-    
+
     setErrors(newErrors)
     if (Object.keys(newErrors).length > 0) return
 
@@ -57,9 +55,9 @@ export default function OptimusConexionPage() {
       const data = await response.json()
       if (data.success) {
         toast.success(
-          language === 'en' 
-            ? 'Message sent. We will contact you shortly.' 
-            : 'Mensaje enviado. Te contactaremos en breve.'
+          language === 'en'
+            ? 'Message sent. We will reach out shortly.'
+            : 'Mensaje recibido. Nos pondremos en contacto muy pronto.'
         )
         setFormData({ nombre: '', telefono: '', email: '', mensaje: '' })
       } else {
@@ -72,148 +70,133 @@ export default function OptimusConexionPage() {
     }
   }
 
+  const labelClass = 'block text-[11px] font-bold uppercase tracking-[0.18em] text-luma-stone mb-1'
+
   return (
-    <>
-      {/* Hero Section */}
-      <section className="relative pt-32 pb-16 bg-tecvox-black overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-b from-tecvox-blue/10 to-transparent"></div>
-        <div className="absolute top-20 right-0 w-96 h-96 bg-tecvox-blue/5 rounded-full blur-3xl"></div>
-        
-        <div className="max-w-7xl mx-auto px-4 relative z-10">
-          <div className="text-center">
-            <p className="text-tecvox-blue-accent text-sm mb-2">
-              {language === 'en' ? 'Home / Optimus Connection' : 'Inicio / Optimus Conexión'}
-            </p>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-              {language === 'en' ? 'Optimus Connection' : 'Optimus Conexión'}
-            </h1>
-            <p className="text-tecvox-gray text-lg max-w-2xl mx-auto">
-              {language === 'en' 
-                ? 'Need more information? Contact us and we will help you find the best technological solution for your business.'
-                : '¿Necesitas más información? Contáctanos y te ayudaremos a encontrar la mejor solución tecnológica para tu empresa.'
-              }
-            </p>
-          </div>
+    <div className="bg-luma-paper min-h-screen">
+      {/* Encabezado editorial */}
+      <section className="pt-32 pb-14 border-b border-luma-line px-5">
+        <div className="max-w-7xl mx-auto">
+          <p className="text-xs font-bold uppercase tracking-[0.22em] text-luma-coral mb-4">
+            {language === 'en' ? 'Home / DevLuma Connection' : 'Inicio / DevLuma Conexión'}
+          </p>
+          <h1 className="font-display text-5xl sm:text-6xl md:text-7xl font-semibold text-luma-ink leading-[1.03] max-w-4xl">
+            {language === 'en' ? 'Let’s connect your systems' : 'Hablemos de tu operación'}
+          </h1>
+          <p className="text-luma-stone text-lg max-w-2xl mt-5 leading-relaxed">
+            {language === 'en'
+              ? 'Tell us what your team needs and we will help you design the right technical plan.'
+              : 'Cuéntanos qué necesita tu equipo y te ayudaremos a elegir la solución tecnológica adecuada.'}
+          </p>
         </div>
       </section>
 
-      {/* Formulario de Contacto */}
-      <section className="py-16 bg-tecvox-dark relative overflow-hidden">
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-tecvox-blue/5 rounded-full blur-3xl"></div>
-        
-        <div className="max-w-7xl mx-auto px-4 relative z-10">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            {/* Formulario */}
-            <div className="animate-fade-in-up">
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-8">
-                {language === 'en' ? 'Contact Us' : 'Comunícate con nosotros'}
-              </h2>
+      {/* Formulario + panel visual */}
+      <section className="section-padding">
+        <div className="max-w-7xl mx-auto bg-luma-white border border-luma-ink/15 grid lg:grid-cols-12">
+          {/* Formulario */}
+          <div className="lg:col-span-7 p-8 md:p-14">
+            <h2 className="font-display text-3xl md:text-4xl font-semibold text-luma-ink mb-2">
+              {language === 'en' ? 'Send us a note' : 'Envíanos un mensaje'}
+            </h2>
+            <p className="text-sm text-luma-stone mb-10">
+              {language === 'en' ? 'Or write directly to ' : 'O escríbenos directamente a '}
+              <a href="mailto:hello@devluma.com.mx" className="font-semibold text-luma-coral hover:underline">
+                hello@devluma.com.mx
+              </a>
+            </p>
 
-              <form onSubmit={handleSubmit} className="space-y-6">
+            <form onSubmit={handleSubmit} className="space-y-8">
+              <div className="grid sm:grid-cols-2 gap-8">
                 <div>
-                  <label className="flex items-center gap-2 text-tecvox-gray-light text-sm mb-2">
-                    <HiUser className="text-tecvox-blue-accent w-4 h-4" />
-                    {language === 'en' ? 'Name' : 'Nombre'}
-                  </label>
+                  <label className={labelClass}>{language === 'en' ? 'Name' : 'Nombre'}</label>
                   <input
                     type="text"
-                    placeholder={language === 'en' ? 'Your name' : 'Tu nombre'}
+                    placeholder={language === 'en' ? 'Your full name' : 'Tu nombre completo'}
                     value={formData.nombre}
                     onChange={(e) => setFormData({ ...formData, nombre: e.target.value })}
-                    className={`input-field ${errors.nombre ? 'border-red-500' : ''}`}
+                    className={`input-editorial ${errors.nombre ? 'border-b-red-600' : ''}`}
                   />
-                  {errors.nombre && <p className="text-red-400 text-sm mt-1">{errors.nombre}</p>}
+                  {errors.nombre && <p className="text-red-600 text-xs mt-1">{errors.nombre}</p>}
                 </div>
 
                 <div>
-                  <label className="flex items-center gap-2 text-tecvox-gray-light text-sm mb-2">
-                    <HiPhone className="text-tecvox-blue-accent w-4 h-4" />
-                    {language === 'en' ? 'Phone' : 'Teléfono'}
-                  </label>
+                  <label className={labelClass}>{language === 'en' ? 'Phone' : 'Teléfono'}</label>
                   <input
                     type="tel"
                     placeholder="55 1234 5678"
                     value={formData.telefono}
                     onChange={(e) => setFormData({ ...formData, telefono: e.target.value })}
-                    className={`input-field ${errors.telefono ? 'border-red-500' : ''}`}
+                    className={`input-editorial ${errors.telefono ? 'border-b-red-600' : ''}`}
                   />
-                  {errors.telefono && <p className="text-red-400 text-sm mt-1">{errors.telefono}</p>}
-                </div>
-
-                <div>
-                  <label className="flex items-center gap-2 text-tecvox-gray-light text-sm mb-2">
-                    <HiMail className="text-tecvox-blue-accent w-4 h-4" />
-                    {language === 'en' ? 'Email' : 'Mail'}
-                  </label>
-                  <input
-                    type="email"
-                    placeholder="tu@email.com"
-                    value={formData.email}
-                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    className={`input-field ${errors.email ? 'border-red-500' : ''}`}
-                  />
-                  {errors.email && <p className="text-red-400 text-sm mt-1">{errors.email}</p>}
-                </div>
-
-                <div>
-                  <label className="flex items-center gap-2 text-tecvox-gray-light text-sm mb-2">
-                    <HiMail className="text-tecvox-blue-accent w-4 h-4" />
-                    {language === 'en' ? 'Your message' : 'Tu mensaje aquí'}
-                  </label>
-                  <textarea
-                    rows={5}
-                    placeholder={language === 'en' ? 'Write your message...' : 'Escribe tu mensaje...'}
-                    value={formData.mensaje}
-                    onChange={(e) => setFormData({ ...formData, mensaje: e.target.value })}
-                    className={`input-field resize-none ${errors.mensaje ? 'border-red-500' : ''}`}
-                  ></textarea>
-                  {errors.mensaje && <p className="text-red-400 text-sm mt-1">{errors.mensaje}</p>}
-                </div>
-
-                <button
-                  type="submit"
-                  disabled={loading}
-                  className="btn-primary w-full flex items-center justify-center gap-2 py-4 text-lg"
-                >
-                  {loading ? (
-                    <div className="w-6 h-6 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
-                  ) : (
-                    <>
-                      <FaPaperPlane className="w-5 h-5" />
-                      {language === 'en' ? 'Send Message' : 'Enviar mensaje'}
-                    </>
-                  )}
-                </button>
-              </form>
-            </div>
-
-            {/* Imagen a la derecha */}
-            <div className="animate-fade-in-right">
-              <div className="relative h-[500px] rounded-2xl overflow-hidden shadow-2xl">
-                <Image
-                  src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=600&h=800&fit=crop"
-                  alt="Contact"
-                  width={600}
-                  height={800}
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-tecvox-black/60 to-transparent"></div>
-                <div className="absolute bottom-0 left-0 right-0 p-8">
-                  <h3 className="text-2xl font-bold text-white mb-2">
-                    {language === 'en' ? 'We are here to help' : 'Estamos para ayudarte'}
-                  </h3>
-                  <p className="text-tecvox-gray-light">
-                    {language === 'en' 
-                      ? 'Contact us and we will respond within 24 hours.' 
-                      : 'Contáctanos y te responderemos en menos de 24 horas.'
-                    }
-                  </p>
+                  {errors.telefono && <p className="text-red-600 text-xs mt-1">{errors.telefono}</p>}
                 </div>
               </div>
+
+              <div>
+                <label className={labelClass}>{language === 'en' ? 'Email' : 'Correo electrónico'}</label>
+                <input
+                  type="email"
+                  placeholder="tu@empresa.com"
+                  value={formData.email}
+                  onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                  className={`input-editorial ${errors.email ? 'border-b-red-600' : ''}`}
+                />
+                {errors.email && <p className="text-red-600 text-xs mt-1">{errors.email}</p>}
+              </div>
+
+              <div>
+                <label className={labelClass}>{language === 'en' ? 'Message' : 'Tu mensaje'}</label>
+                <textarea
+                  rows={5}
+                  placeholder={language === 'en' ? 'Share details about your inquiry...' : 'Compártenos los detalles de tu consulta...'}
+                  value={formData.mensaje}
+                  onChange={(e) => setFormData({ ...formData, mensaje: e.target.value })}
+                  className={`input-editorial resize-none ${errors.mensaje ? 'border-b-red-600' : ''}`}
+                />
+                {errors.mensaje && <p className="text-red-600 text-xs mt-1">{errors.mensaje}</p>}
+              </div>
+
+              <button type="submit" disabled={loading} className="btn-luma-dark px-10 py-4 group">
+                {loading ? (
+                  <div className="w-5 h-5 border-2 border-luma-paper border-t-transparent rounded-full animate-spin" />
+                ) : (
+                  <>
+                    {language === 'en' ? 'Send message' : 'Enviar mensaje'}
+                    <HiArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </>
+                )}
+              </button>
+            </form>
+          </div>
+
+          {/* Imagen + tarjeta informativa en tinta */}
+          <div className="lg:col-span-5 flex flex-col bg-luma-ink text-luma-paper">
+            <div className="relative flex-1 min-h-[300px] overflow-hidden">
+              <Image
+                src="https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?w=700&h=900&fit=crop"
+                alt="Contacto DevLuma"
+                width={700}
+                height={900}
+                className="w-full h-full object-cover opacity-90"
+              />
+            </div>
+            <div className="p-8 md:p-10 space-y-3 border-t border-luma-solar">
+              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-luma-solar">
+                devluma.com.mx
+              </span>
+              <h3 className="font-display text-2xl font-medium">
+                {language === 'en' ? 'We reply fast' : 'Estamos para ayudarte'}
+              </h3>
+              <p className="text-sm text-luma-paper/75 leading-relaxed">
+                {language === 'en'
+                  ? 'Average response time under 24 business hours.'
+                  : 'Nuestro equipo responde en menos de 24 horas hábiles.'}
+              </p>
             </div>
           </div>
         </div>
       </section>
-    </>
+    </div>
   )
 }

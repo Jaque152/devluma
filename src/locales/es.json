@@ -1,110 +1,110 @@
 {
   "header": {
-    "email": "atencion@tecvox.com.mx",
+    "email": "hello@devluma.com.mx",
     "address": "Gral. Juan Cano 87 #100, San Miguel Chapultepec II Secc, CDMX, 11850",
     "phone": "55 5273 1980",
-    "brand": "TecVox",
+    "brand": "DevLuma",
     "nav": {
-      "dashboard": "Dashboard",
-      "equipo": "Equipo TecVox",
-      "soluciones": "Soluciones Digitales",
-      "planes": "Planes TecVox",
-      "conexion": "TecVox Conexión"
+      "dashboard": "Inicio",
+      "equipo": "Equipo DevLuma",
+      "soluciones": "Soluciones",
+      "planes": "Planes",
+      "conexion": "Contacto"
     },
     "language": "EN"
   },
   "footer": {
-    "description": "Brindamos mantenimiento especializado en equipos de cómputo para conservar tu infraestructura tecnológica funcionando de manera óptima.",
+    "description": "Cuidamos tu infraestructura tecnológica con mantenimiento preventivo, soporte cercano y claridad en cada paso.",
     "contact": "Contacto",
-    "links": "Enlaces",
-    "dashboard": "Dashboard",
-    "equipo": "Equipo TecVox",
-    "soluciones": "Soluciones Digitales",
-    "planes": "Planes TecVox",
-    "rights": "© 2026 TecVox. Todos los derechos reservados.",
+    "links": "Navegación",
+    "dashboard": "Inicio",
+    "equipo": "Equipo DevLuma",
+    "soluciones": "Soluciones",
+    "planes": "Planes",
+    "rights": "© 2026 DevLuma. Todos los derechos reservados.",
     "privacy": "Aviso de privacidad",
     "terms": "Términos y condiciones",
     "refund": "Política de reembolso"
   },
   "home": {
     "hero": {
-      "title": "Calidad en el servicio",
-      "subtitle": "Mantenimiento de Sistemas TI",
-      "cta": "Nuestros planes",
+      "title": "Claridad y continuidad tecnológica",
+      "subtitle": "Sistemas TI sin fricciones",
+      "cta": "Explorar planes",
       "call": "Llámanos",
       "write": "Escríbenos"
     },
     "services": {
-      "title": "Lo que hacemos",
-      "subtitle": "Nuestros servicios",
-      "description": "Ofrecemos soluciones integrales de mantenimiento de equipos de cómputo, garantizando que tu infraestructura tecnológica funcione siempre al máximo rendimiento.",
+      "title": "Capacidades",
+      "subtitle": "Cómo te acompañamos",
+      "description": "Diseñamos esquemas de mantenimiento y consultoría para que tus equipos y sistemas operen siempre ágiles, protegidos y predecibles.",
       "cta": "Ver planes",
       "card1": "Mantenimiento de sistemas TI",
-      "card2": "Mantenimiento de equipos de cómputo",
+      "card2": "Cuidado de equipos de cómputo",
       "card3": "Consultoría tecnológica"
     },
     "values": {
-      "title": "Compromiso con la excelencia",
+      "title": "Principios de trabajo",
       "subtitle": "Nuestros valores",
       "value1": {
-        "title": "Integridad y Transparencia",
-        "description": "Actuamos con claridad y rectitud en cada interacción, generando vínculos de confianza y credibilidad con clientes y aliados."
+        "title": "Claridad y Honestidad",
+        "description": "Comunicamos cada diagnóstico y recomendación sin tecnicismos innecesarios, construyendo relaciones duraderas basadas en confianza."
       },
       "value2": {
-        "title": "Innovación Constante",
-        "description": "Promovemos un entorno creativo y de perfeccionamiento continuo, explorando alternativas para renovar y potenciar nuestras soluciones tecnológicas."
+        "title": "Mejora Permanente",
+        "description": "Revisamos procesos y herramientas de forma constante para anticipar cambios y elevar el rendimiento de tu entorno digital."
       },
       "value3": {
-        "title": "Orientación al Cliente",
-        "description": "Colocamos al cliente en el centro de nuestras decisiones, atendiendo sus requerimientos y ajustando nuestros servicios para entregar el mayor valor posible."
+        "title": "Enfoque en tu Operación",
+        "description": "Entendemos la dinámica real de tu negocio antes de proponer una solución, priorizando siempre lo que te genera mayor estabilidad."
       }
     },
     "commitment": {
-      "title": "Comprometidos con resultados excepcionales",
-      "subtitle": "Calidad en el servicio",
-      "description": "Contamos con un equipo de profesionales experimentados y dedicados, que fusionan conocimiento técnico y vocación tecnológica para lograr resultados sobresalientes en cada iniciativa.",
-      "cta": "Ver planes"
+      "title": "Resultados medibles",
+      "subtitle": "Ingeniería hecha para durar",
+      "description": "Reunimos experiencia práctica y acompañamiento cercano para resolver incidencias rápido y fortalecer la base tecnológica de tu empresa.",
+      "cta": "Conocer planes"
     },
     "cta": {
-      "title": "El mejor servicio de mantenimiento tecnológico para nuestros clientes",
-      "cta": "Sobre nosotros"
+      "title": "Dale a tu empresa una infraestructura que simplemente funcione",
+      "cta": "Conócenos"
     },
     "offer": {
-      "title": "Nuestra oferta",
-      "subtitle": "Mantenimiento tecnológico de calidad.",
-      "description": "Garantizamos que tus sistemas trabajen con fluidez y sin interrupciones. Esto contempla actualizaciones de software, reparaciones de hardware, supervisión permanente y prevención de fallos."
+      "title": "Lo que incluye",
+      "subtitle": "Cobertura tecnológica continua.",
+      "description": "Desde actualizaciones y blindaje de seguridad hasta supervisión preventiva de hardware y software para evitar paros inesperados."
     },
     "contact": {
-      "title": "Déjanos tus comentarios",
+      "title": "Escríbenos",
       "name": "Nombre",
-      "email": "Email",
+      "email": "Correo electrónico",
       "message": "Mensaje",
-      "submit": "Enviar",
-      "success": "Mensaje enviado. Te contactaremos en breve."
+      "submit": "Enviar mensaje",
+      "success": "Mensaje recibido. Nuestro equipo te contactará muy pronto."
     }
   },
   "cart": {
-    "title": "Carrito",
-    "subtitle": "Revisa tu selección, aplica un cupón (si tienes) y finaliza tu compra.",
-    "products": "Productos",
+    "title": "Tu carrito",
+    "subtitle": "Verifica tu selección, aplica un cupón si cuentas con uno y completa tu contratación.",
+    "products": "Servicios seleccionados",
     "unitPrice": "Precio unitario",
     "quantity": "Cantidad",
     "total": "Total",
-    "remove": "Quitar",
-    "coupon": "Cupón",
-    "couponPlaceholder": "Ingresa tu cupón",
+    "remove": "Eliminar",
+    "coupon": "Código de cupón",
+    "couponPlaceholder": "Ingresa tu código",
     "apply": "Aplicar",
-    "invalidCoupon": "Cupón inválido",
-    "cartTotal": "Total del carrito",
+    "invalidCoupon": "El cupón no es válido",
+    "cartTotal": "Resumen de compra",
     "subtotal": "Subtotal",
     "iva": "IVA",
     "grandTotal": "Total",
-    "checkout": "Ir a checkout",
+    "checkout": "Continuar al pago",
     "empty": "Vaciar carrito",
-    "emptyMessage": "Tu carrito está vacío"
+    "emptyMessage": "Aún no has agregado planes a tu carrito"
   },
   "checkout": {
-    "title": "Checkout",
+    "title": "Finalizar compra",
     "billing": "Datos de facturación",
     "name": "Nombre",
     "lastname": "Apellidos",
@@ -112,227 +112,227 @@
     "companyOptional": "Opcional",
     "country": "País",
     "address": "Calle y número",
-    "interior": "Interior / Depto (opcional)",
+    "interior": "Interior / Oficina (opcional)",
     "city": "Ciudad",
     "state": "Estado",
-    "postal": "C.P.",
+    "postal": "Código postal",
     "phone": "Teléfono",
-    "email": "Email",
-    "payment": "Datos de pago",
-    "paymentDescription": "Proporciona los datos de tu tarjeta para efectuar el pago con total seguridad.",
-    "cardholder": "Titular",
+    "email": "Correo electrónico",
+    "payment": "Información de pago",
+    "paymentDescription": "Ingresa los datos de tu tarjeta para procesar el pago de forma segura y cifrada.",
+    "cardholder": "Nombre en la tarjeta",
     "cardNumber": "Número de tarjeta",
     "expiry": "Vencimiento",
     "cvc": "CVC",
-    "summary": "Resumen",
-    "pay": "Pagar ahora",
-    "secure": "Proceso seguro por Keycop"
+    "summary": "Tu pedido",
+    "pay": "Confirmar pago",
+    "secure": "Pago cifrado procesado por Octano"
   },
   "success": {
-    "title": "¡Compra Exitosa!",
-    "subtitle": "Tu pago ha sido procesado correctamente",
-    "description": "Te enviamos un correo de confirmación. Si tienes preguntas, comunícate con nosotros en atencion@tecvox.com.mx",
-    "transaction": "Transacción",
+    "title": "¡Compra confirmada!",
+    "subtitle": "Recibimos tu pago sin inconvenientes",
+    "description": "Enviamos el comprobante a tu correo. Para cualquier consulta escríbenos a hello@devluma.com.mx",
+    "transaction": "Folio de transacción",
     "date": "Fecha",
-    "total": "Total",
-    "products": "Productos",
-    "cta": "Seguir Comprando"
+    "total": "Total pagado",
+    "products": "Servicios",
+    "cta": "Volver al inicio"
   },
   "planPersonalizado": {
-    "title": "Plan personalizado",
-    "subtitle": "Plan Personalizado",
-    "description": "Solicita una cotización",
-    "info": "Uno de nuestros especialistas te contactará con el plan adecuado para ti. Escríbenos aquí.",
-    "help": "Si requieres ayuda, escríbenos a atencion@tecvox.com.mx.",
-    "folio": "Ingresa el folio proporcionado por tu ejecutivo de ventas",
-    "folioPlaceholder": "Ej. OM-12345",
-    "amount": "Ingresa el monto a pagar proporcionado por tu ejecutivo de ventas",
-    "totalFinal": "Total final",
-    "addToCart": "Añadir Al Carrito",
-    "error": "Ingresa un folio y un monto válidos."
+    "title": "Plan a la medida",
+    "subtitle": "Cotización personalizada",
+    "description": "Solicita una propuesta ajustada a tu equipo",
+    "info": "Un especialista de DevLuma te acompañará para definir exactamente los alcances que tu operación requiere.",
+    "help": "¿Tienes dudas? Escríbenos a hello@devluma.com.mx.",
+    "folio": "Folio asignado por tu asesor",
+    "folioPlaceholder": "Ej. DL-12345",
+    "amount": "Monto autorizado por tu asesor",
+    "totalFinal": "Total a pagar",
+    "addToCart": "Agregar al carrito",
+    "error": "Por favor ingresa un folio y un monto válidos."
   },
   "equipo": {
-    "title": "Equipo TecVox",
-    "breadcrumb": "Inicio/Equipo TecVox",
-    "hero": "En TecVox",
-    "heroDescription": "Nos encargamos del mantenimiento tecnológico con nuestro equipo de profesionales.",
-    "heroSub": "Contáctanos y conservaremos tus sistemas actualizados, garantizando su desempeño ideal.",
-    "cta": "Contáctanos",
-    "solutions": "Soluciones Personalizadas y Avanzadas",
-    "solutionsTitle": "Para empresas de todos los tamaños",
-    "solutionsDescription": "Desde pequeños negocios hasta grandes corporativos, nuestra meta es proporcionar un servicio a la medida que se ajuste a los requerimientos particulares de cada cliente."
+    "title": "Equipo DevLuma",
+    "breadcrumb": "Inicio/Equipo DevLuma",
+    "hero": "Nuestra forma de trabajar",
+    "heroDescription": "Especialistas dedicados a mantener tu tecnología estable y actualizada.",
+    "heroSub": "Conversemos y diseñemos un plan preventivo que te ahorre tiempo e imprevistos.",
+    "cta": "Hablemos",
+    "solutions": "Ingeniería adaptable",
+    "solutionsTitle": "Pensado para empresas en crecimiento",
+    "solutionsDescription": "Ya sea un estudio independiente o una operación corporativa, ajustamos cada servicio a tu ritmo y presupuesto."
   },
   "soluciones": {
-    "title": "Soluciones Digitales",
-    "breadcrumb": "Inicio/Soluciones Digitales",
-    "subtitle": "Lo que ofrecemos",
-    "title2": "Nuestros Servicios"
+    "title": "Soluciones",
+    "breadcrumb": "Inicio/Soluciones",
+    "subtitle": "Catálogo de servicios",
+    "title2": "Áreas de especialidad"
   },
   "mantenimiento_sistemas": {
     "title": "Mantenimiento de Sistemas TI",
-    "breadcrumb": "Inicio/Soluciones Digitales/Mantenimiento de Sistemas TI",
+    "breadcrumb": "Inicio/Soluciones/Mantenimiento de Sistemas TI",
     "accordion1": "Mantenimiento de Sistemas TI",
-    "accordion2": "Mantenimiento de equipos de cómputo",
+    "accordion2": "Cuidado de equipos de cómputo",
     "accordion3": "Consultoría tecnológica",
     "content": {
       "title": "Mantenimiento de Sistemas TI",
       "soporte": {
         "title": "Soporte técnico especializado",
-        "description": "Contamos con técnicos certificados listos para atender cualquier incidencia, mediante asistencia a distancia o presencial. Nos enfocamos en mantener tus sistemas operando con eficiencia, reduciendo tiempos de paro y asegurando la continuidad del servicio."
+        "description": "Atención remota o presencial por especialistas certificados para resolver incidentes con rapidez, acortar tiempos de espera y sostener la continuidad operativa."
       },
       "actualizaciones": {
-        "title": "Actualizaciones de software",
-        "description": "La actualización constante de tus sistemas es vital para la protección y el desempeño. Administramos todas las mejoras de software, abarcando sistemas operativos y aplicaciones concretas, para que cada componente funcione correctamente y con los últimos parches de seguridad."
+        "title": "Actualizaciones y seguridad",
+        "description": "Gestionamos parches, versiones y configuraciones en sistemas operativos y aplicaciones clave para cerrar vulnerabilidades sin frenar a tu equipo."
       },
       "redes": {
         "title": "Optimización de redes",
-        "description": "Una red eficaz es el pilar de cualquier entorno tecnológico. Brindamos servicios de revisión y optimización de redes para que tu información fluya con velocidad y protección. Esto abarca configuración de routers, switches, firewalls y políticas de red seguras."
+        "description": "Auditamos y ajustamos routers, switches, firewalls y políticas internas para garantizar conexiones veloces, estables y resguardadas."
       },
       "monitoreo": {
-        "title": "Monitoreo proactivo",
-        "description": "Instalamos herramientas de supervisión permanente que identifican y notifican irregularidades en tus sistemas. Así podemos adelantarnos a los incidentes y aplicar soluciones antes de que impacten tu operación."
+        "title": "Supervisión preventiva",
+        "description": "Implementamos alertas y monitoreo continuo que detectan anomalías a tiempo, permitiéndonos actuar antes de que afecten tu trabajo diario."
       }
     },
     "cta1": "Ver planes",
-    "cta2": "Contáctanos"
+    "cta2": "Contactar"
   },
   "mantenimiento_equipos": {
-    "title": "Mantenimiento de equipos de cómputo",
-    "breadcrumb": "Inicio/Soluciones Digitales/Mantenimiento de equipos de cómputo",
+    "title": "Cuidado de equipos de cómputo",
+    "breadcrumb": "Inicio/Soluciones/Cuidado de equipos de cómputo",
     "content": {
-      "title": "Mantenimiento de equipos de cómputo",
+      "title": "Cuidado de equipos de cómputo",
       "diagnostico": {
-        "title": "Diagnóstico y reparación",
-        "description": "Efectuamos diagnósticos integrales para detectar cualquier falla en tus equipos de cómputo. (SOFTWARE)"
+        "title": "Diagnóstico y solución",
+        "description": "Evaluación técnica completa para identificar cuellos de botella y fallas de software en tus estaciones de trabajo. (SOFTWARE)"
       },
       "preventivo": {
         "title": "Mantenimiento preventivo",
-        "description": "Para conservar la competitividad y eficiencia de tus equipos, brindamos servicios de actualización de software que incluyen limpieza, diagnóstico, mejoras y mantenimiento preventivo."
+        "description": "Rutinas de limpieza lógica, optimización y actualización para conservar cada equipo rápido, confiable y listo para el trabajo."
       },
       "inventario": {
-        "title": "Gestión de inventario",
-        "description": "Te auxiliamos en la administración del inventario de equipos, documentando cada dispositivo y su condición. Esto simplifica la planeación de adquisiciones y el mantenimiento programado."
+        "title": "Control de inventario",
+        "description": "Registro claro del estado y ciclo de vida de cada dispositivo, facilitando renovaciones planeadas y presupuestos sin sorpresas."
       }
     },
     "cta1": "Solicitar diagnóstico",
-    "cta2": "Ver otros servicios"
+    "cta2": "Explorar otros servicios"
   },
   "consultoria": {
     "title": "Consultoría tecnológica",
-    "breadcrumb": "Inicio/Soluciones Digitales/Consultoría tecnológica",
+    "breadcrumb": "Inicio/Soluciones/Consultoría tecnológica",
     "content": {
       "title": "Consultoría tecnológica",
       "evaluacion": {
-        "title": "Evaluación y diagnóstico",
-        "description": "Realizamos un análisis detallado de tus sistemas vigentes para descubrir puntos de mejora y posibilidades de incorporar nuevas tecnologías. Nuestro estudio considera eficiencia operativa, protección de datos y capacidad de crecimiento."
+        "title": "Auditoría y diagnóstico",
+        "description": "Revisamos tu ecosistema actual para detectar áreas de oportunidad, riesgos de seguridad y mejoras inmediatas en desempeño."
       },
       "planificacion": {
-        "title": "Planificación estratégica",
-        "description": "Diseñamos una hoja de ruta tecnológica congruente con las metas de tu empresa. Incluye sugerencias sobre compra de hardware y software, integración de nuevas herramientas y perfeccionamiento de los procesos actuales."
+        "title": "Hoja de ruta estratégica",
+        "description": "Definimos un plan tecnológico alineado con tus objetivos de negocio, priorizando inversiones útiles en software y equipamiento."
       },
       "implementacion": {
-        "title": "Implementación de soluciones",
-        "description": "Te guiamos en cada fase de la adopción de nuevas tecnologías. Desde la elección de proveedores hasta la instalación y arranque, cuidamos que cada solución se acople sin problemas a tu infraestructura y genere el mayor beneficio."
+        "title": "Puesta en marcha",
+        "description": "Te acompañamos desde la selección de proveedores hasta la integración final para que cada herramienta opere en armonía."
       },
       "capacitacion": {
-        "title": "Capacitación y soporte",
-        "description": "Impartimos programas de formación para tu personal, procurando que todos dominen las nuevas herramientas y las aprovechen al máximo. Adicionalmente, damos soporte continuo para aclarar dudas o resolver inconvenientes."
+        "title": "Capacitación al equipo",
+        "description": "Sesiones prácticas para que tus colaboradores adopten las nuevas herramientas con confianza y aprovechen su potencial."
       },
       "gestion": {
-        "title": "Gestión del cambio",
-        "description": "La adopción de nuevas tecnologías puede ser compleja para cualquier organización. Te ayudamos a administrar este proceso con eficacia, facilitando una transición ordenada y reduciendo al mínimo las interrupciones en tus actividades."
+        "title": "Acompañamiento en el cambio",
+        "description": "Coordinamos la transición hacia nuevas plataformas de manera ordenada, minimizando fricciones y curvas de aprendizaje."
       }
     },
     "cta1": "Solicitar diagnóstico",
-    "cta2": "Ver otros servicios"
+    "cta2": "Explorar otros servicios"
   },
   "planes": {
-    "title": "Planes TecVox",
-    "breadcrumb": "Inicio/Planes TecVox",
-    "subtitle": "El mejor precio",
-    "title2": "Tenemos un plan para tus necesidades",
-    "description": "Brindamos alternativas a la medida que se ajustan a tus exigencias. Nuestra prioridad es ofrecerte calidad superior sin afectar tu presupuesto.",
+    "title": "Planes DevLuma",
+    "breadcrumb": "Inicio/Planes",
+    "subtitle": "Transparencia en cada nivel",
+    "title2": "Elige la cobertura que se adapta a tu operación",
+    "description": "Opciones claras y escalables diseñadas para cuidar tu infraestructura sin comprometer tu presupuesto.",
     "iva": "+ IVA",
-    "cta": "Contrata ahora",
+    "cta": "Contratar plan",
     "personalizado": {
-      "title": "Plan Personalizado",
-      "description": "Entendemos que cada organización posee requerimientos particulares, por ello diseñamos un servicio a la medida, pensado para tu infraestructura, carga operativa y metas tecnológicas.",
-      "subdescription": "Podemos crear un paquete exclusivo con la denominación que prefieras, o conforme a nuestro \"Plan Personalizado\", incluyendo únicamente lo que verdaderamente requieres.",
-      "hasQuote": "¿Ya tienes una cotización?",
-      "hasQuoteDescription": "Puedes efectuar el pago seguro en línea para comenzar de forma inmediata.",
-      "noQuote": "¿Aún no tienes cotización?",
-      "noQuoteDescription": "Contáctanos para programar una consultoría breve sin costo; analizamos tu situación y remitimos una propuesta en menos de 24 horas.",
-      "payment": "Pago",
-      "contact": "Contacto"
+      "title": "Plan a la medida",
+      "description": "Si tu empresa requiere alcances específicos, armamos una propuesta pensada exactamente para tu carga operativa y objetivos.",
+      "subdescription": "Incluye únicamente los módulos y horas de soporte que necesitas, bajo el nombre y esquema que prefieras.",
+      "hasQuote": "¿Ya cuentas con cotización?",
+      "hasQuoteDescription": "Realiza tu pago en línea con total seguridad y arranca de inmediato.",
+      "noQuote": "¿Aún no tienes propuesta?",
+      "noQuoteDescription": "Platícanos tu caso en una breve llamada y te enviamos una cotización en menos de 24 horas.",
+      "payment": "Ir a pago",
+      "contact": "Escribirnos"
     },
     "products": {
       "minisafe": {
         "name": "Plan MiniSafe",
         "price": 150.00,
         "features": [
-          "Actualización de software básica"
+          "Actualización esencial de software"
         ]
       },
       "nanoprotect": {
         "name": "Plan NanoProtect",
         "price": 480.00,
         "features": [
-          "Reparaciones menores (instalación de 1 programa)"
+          "Asistencia puntual (instalación de 1 programa)"
         ]
       },
       "essentials": {
         "name": "Plan Essentials",
         "price": 1250.00,
         "features": [
-          "Limpieza de software básica",
-          "Diagnóstico básico (software)"
+          "Depuración básica de software",
+          "Diagnóstico inicial (software)"
         ]
       },
       "guardian": {
         "name": "Plan Guardián",
         "price": 3376.00,
         "features": [
-          "Limpieza de software básica",
-          "Diagnóstico básico (software)",
-          "Reparaciones menores (instalación de un programa)",
-          "Actualización de software básica"
+          "Depuración básica de software",
+          "Diagnóstico inicial (software)",
+          "Asistencia puntual (instalación de 1 programa)",
+          "Actualización esencial de software"
         ]
       },
       "optimussafe": {
-        "name": "Plan TecVoxSafe",
+        "name": "Plan DevLuma Safe",
         "price": 5625.00,
         "features": [
-          "Limpieza de software básica",
-          "Diagnóstico básico (software)",
-          "Reparaciones menores (instalación de un programa)",
-          "Actualización de software básica",
-          "Mantenimiento preventivo básico",
-          "Consultoría tecnológica básica (evaluación, diagnóstico preliminar)"
+          "Depuración básica de software",
+          "Diagnóstico inicial (software)",
+          "Asistencia puntual (instalación de 1 programa)",
+          "Actualización esencial de software",
+          "Mantenimiento preventivo inicial",
+          "Asesoría tecnológica básica (evaluación preliminar)"
         ]
       },
       "inicial": {
         "name": "Plan Inicial",
         "price": 8420.00,
         "features": [
-          "Limpieza de software básica",
-          "Diagnóstico básico (software)",
-          "Reparaciones menores (instalación de un programa)",
-          "Actualización de software básica",
-          "Mantenimiento preventivo básico",
-          "Consultoría tecnológica básica",
-          "Mantenimiento de sistemas IT",
-          "Soporte técnico especializado"
+          "Depuración básica de software",
+          "Diagnóstico inicial (software)",
+          "Asistencia puntual (instalación de 1 programa)",
+          "Actualización esencial de software",
+          "Mantenimiento preventivo inicial",
+          "Asesoría tecnológica básica",
+          "Cuidado de sistemas TI",
+          "Soporte técnico dedicado"
         ]
       },
       "protege": {
         "name": "Plan Protege",
         "price": 12195.00,
         "features": [
-          "Mantenimiento de Sistemas IT",
-          "Soporte técnico especializado",
-          "Actualizaciones de software",
+          "Cuidado de sistemas TI",
+          "Soporte técnico dedicado",
+          "Gestión de actualizaciones",
           "Mantenimiento de equipos de cómputo",
-          "Diagnóstico y reparación",
+          "Diagnóstico y corrección",
           "Mantenimiento preventivo",
           "Consultoría tecnológica",
           "Evaluación y diagnóstico"
@@ -343,53 +343,53 @@
         "price": 16300.00,
         "features": [
           "Soporte técnico avanzado",
-          "Optimización de Redes (Solo una red)",
-          "Diagnóstico y reparación",
+          "Optimización de red (1 red)",
+          "Diagnóstico y corrección",
           "Actualización de componentes",
-          "Planificación estratégica"
+          "Planeación estratégica"
         ]
       },
       "conecta": {
         "name": "Plan Conecta",
         "price": 22195.00,
         "features": [
-          "Soporte técnico especializado",
-          "Monitoreo proactivo",
+          "Soporte técnico dedicado",
+          "Supervisión preventiva",
           "Mantenimiento preventivo",
-          "Gestión de inventario",
-          "Implementación de soluciones",
-          "Capacitación y soporte"
+          "Control de inventario",
+          "Puesta en marcha de soluciones",
+          "Capacitación y acompañamiento"
         ]
       },
       "optimiza": {
         "name": "Plan Optimiza",
         "price": 28320.00,
         "features": [
-          "Soporte técnico completo",
-          "Optimización de Redes (dos redes)",
-          "Monitoreo proactivo",
-          "Diagnóstico y reparación",
+          "Soporte técnico integral",
+          "Optimización de red (2 redes)",
+          "Supervisión preventiva",
+          "Diagnóstico y corrección",
           "Actualización de componentes",
-          "Gestión de inventario",
+          "Control de inventario",
           "Evaluación y diagnóstico",
-          "Planificación estratégica",
-          "Capacitación y soporte"
+          "Planeación estratégica",
+          "Capacitación y acompañamiento"
         ]
       },
       "corporativo": {
         "name": "Plan Corporativo",
         "price": 35150.00,
         "features": [
-          "Soluciones a medida",
-          "Optimización de Redes (cinco redes)",
-          "Monitoreo proactivo",
-          "Diagnóstico y reparación",
+          "Configuración a la medida",
+          "Optimización de red (5 redes)",
+          "Supervisión preventiva",
+          "Diagnóstico y corrección",
           "Mantenimiento preventivo",
           "Actualización de componentes",
-          "Gestión de inventario",
-          "Planificación estratégica",
-          "Implementación de soluciones",
-          "Capacitación y soporte"
+          "Control de inventario",
+          "Planeación estratégica",
+          "Puesta en marcha de soluciones",
+          "Capacitación y acompañamiento"
         ]
       },
       "titanium": {
@@ -397,23 +397,23 @@
         "price": 40300.00,
         "features": [
           "Mantenimiento de sistemas TI (preventivo y correctivo)",
-          "Mantenimiento de equipos de cómputo (hasta 10 equipos)",
+          "Cuidado de equipos (hasta 10 dispositivos)",
           "Evaluación y diagnóstico",
-          "Consultoría tecnológica básica (5 horas)",
-          "Soporte técnico remoto e in situ (10 horas)",
-          "Reporte técnico"
+          "Consultoría tecnológica (5 horas)",
+          "Soporte remoto y en sitio (10 horas)",
+          "Reporte ejecutivo técnico"
         ]
       },
       "platino": {
         "name": "Plan Platino",
         "price": 48125.00,
         "features": [
-          "Capacitación al personal IT o usuarios finales (10 horas)",
-          "Implementación de soluciones medianas",
+          "Capacitación para personal TI o usuarios (10 horas)",
+          "Despliegue de soluciones intermedias",
           "Soporte proactivo con monitoreo",
-          "Planificación estratégica IT",
-          "Gestión de incidentes crítica (SLA de 6 horas)",
-          "Ideal para: Empresas con entre 25 y 30 usuarios"
+          "Hoja de ruta estratégica TI",
+          "Atención de incidentes críticos (SLA 6 horas)",
+          "Recomendado para: Equipos de 25 a 30 usuarios"
         ]
       },
       "zafiro": {
@@ -421,11 +421,11 @@
         "price": 56320.00,
         "features": [
           "Gestión avanzada del cambio",
-          "Consultoría especializada (10 horas, nivel senior)",
-          "Implementación de nuevas tecnologías",
-          "Gestión y optimización de redes LAN/WAN",
-          "Diagnóstico completo de ciberseguridad",
-          "Ideal para: Firmas financieras, logísticas o corporativas"
+          "Consultoría senior especializada (10 horas)",
+          "Adopción de nuevas tecnologías",
+          "Administración y mejora de redes LAN/WAN",
+          "Diagnóstico integral de ciberseguridad",
+          "Recomendado para: Firmas financieras, logísticas o corporativas"
         ]
       },
       "diamante": {
@@ -433,34 +433,34 @@
         "price": 60240.00,
         "features": [
           "Integración de infraestructura híbrida",
-          "Soporte especializado en sistemas ERP/CRM",
+          "Soporte especializado ERP/CRM",
           "Implementación de soluciones personalizadas",
           "Gestión documental electrónica",
           "Auditoría de cumplimiento (TI + privacidad)",
-          "Ideal para: Corporativos interconectados"
+          "Recomendado para: Corporativos multisede"
         ]
       },
       "obsidiana": {
         "name": "Plan Obsidiana",
         "price": 65860.00,
         "features": [
-          "Consultor IT asignado (12 horas)",
-          "Dirección de tecnología tercerizada (vCIO/vCTO)",
-          "Implementación de políticas de seguridad",
-          "Desarrollo e integración de soluciones a la medida (3 módulos)",
-          "Capacitación y cultura digital (15 horas)",
-          "Ideal para: Empresas que quieren convertir su infraestructura TI en un activo competitivo"
+          "Consultor TI dedicado (12 horas)",
+          "Dirección tecnológica externa (vCIO/vCTO)",
+          "Diseño de políticas de seguridad",
+          "Desarrollo e integración a medida (3 módulos)",
+          "Formación en cultura digital (15 horas)",
+          "Recomendado para: Empresas que impulsan su negocio con tecnología"
         ]
       }
     }
   },
   "conexion": {
-    "title": "TecVox Conexión",
+    "title": "DevLuma Conexión",
     "comingSoon": "Próximamente"
   },
   "common": {
     "loading": "Cargando...",
-    "error": "Ha ocurrido un error",
+    "error": "Ocurrió un error inesperado",
     "retry": "Reintentar"
   }
 }

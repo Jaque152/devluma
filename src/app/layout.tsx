@@ -8,8 +8,9 @@ import './globals.css'
 import { CurrencyProvider } from '@/contexts/CurrencyContext'
 
 export const metadata: Metadata = {
-  title: 'TecVox - Mantenimiento de Sistemas TI',
-  description: 'Nos especializamos en el mantenimiento de equipos de cómputo, ofreciendo soluciones integrales para asegurar que tu infraestructura tecnológica siempre esté en óptimas condiciones.',
+  title: 'DevLuma — Ingeniería y Continuidad Tecnológica',
+  description:
+    'Mantenimiento preventivo, soporte ágil y arquitectura TI clara para empresas que no pueden detener su operación.',
   icons: {
     icon: '/logo.svg',
   },
@@ -22,7 +23,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="es">
-      <body className="min-h-screen flex flex-col">
+      <body className="min-h-screen flex flex-col bg-luma-paper text-luma-ink antialiased selection:bg-luma-coral selection:text-white">
         <LanguageProvider>
           <CurrencyProvider>
             <CartProvider>
@@ -35,9 +36,11 @@ export default function RootLayout({
                 position="top-right"
                 toastOptions={{
                   style: {
-                    background: '#121212',
-                    color: '#f8fafc',
-                    border: '1px solid rgba(59, 130, 246, 0.3)',
+                    background: '#111815',
+                    color: '#F7F4EE',
+                    border: '1px solid #E8533F',
+                    borderRadius: '0px',
+                    fontFamily: 'Plus Jakarta Sans, sans-serif',
                   },
                 }}
               />

@@ -4,65 +4,69 @@ import React from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { useLanguage } from '@/contexts/LanguageContext'
-import { FaArrowRight, FaCheckCircle } from 'react-icons/fa'
+import { HiArrowUpRight } from 'react-icons/hi2'
 
 export default function CommitmentSection() {
   const { t, language } = useLanguage()
 
   const features = [
-    language === 'en' ? 'Highly trained professionals' : 'Profesionales altamente capacitados',
-    language === 'en' ? 'Proven experience in the sector' : 'Experiencia comprobada en el sector',
-    language === 'en' ? 'Passion for technology' : 'Pasión por la tecnología',
-    language === 'en' ? 'Exceptional results guaranteed' : 'Resultados excepcionales garantizados',
+    language === 'en' ? 'Certified engineering specialists' : 'Ingenieros certificados y en actualización constante',
+    language === 'en' ? 'Experience in critical operations' : 'Experiencia comprobada en entornos exigentes',
+    language === 'en' ? 'Preventive, transparent workflow' : 'Metodología preventiva y comunicación clara',
+    language === 'en' ? 'Measurable reliability results' : 'Resultados medibles en continuidad y velocidad',
   ]
 
   return (
-    <section className="section-padding bg-tecvox-darker relative overflow-hidden">
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-tecvox-blue/5 rounded-full blur-3xl"></div>
-
-      <div className="max-w-7xl mx-auto relative z-10">
-        <div className="grid lg:grid-cols-5 gap-12 items-center">
-          {/* Imagen - 40% */}
-          <div className="lg:col-span-2 animate-fade-in-right">
-            <div className="relative">
-              <div className="relative h-[500px] rounded-2xl overflow-hidden shadow-2xl">
-                <Image
-                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=800&fit=crop"
-                  alt="Professional team"
-                  width={600}
-                  height={800}
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-tecvox-black/80 to-transparent"></div>
-              </div>
+    <section className="section-padding bg-luma-white">
+      <div className="max-w-7xl mx-auto">
+        <div className="grid lg:grid-cols-12 gap-14 items-center">
+          {/* Fotografía editorial con bloque offset solar */}
+          <div className="lg:col-span-5 relative">
+            <div className="absolute -bottom-5 -right-5 w-full h-full bg-luma-solar" />
+            <div className="relative aspect-[4/5] overflow-hidden bg-luma-cream">
+              <Image
+                src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=700&h=880&fit=crop"
+                alt="Equipo de ingeniería DevLuma"
+                width={700}
+                height={880}
+                className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+              />
             </div>
           </div>
 
-          {/* Texto - 60% */}
-          <div className="lg:col-span-3 space-y-6 animate-fade-in-up">
-            <span className="text-tecvox-blue-accent font-semibold text-sm uppercase tracking-wider">
+          {/* Manifiesto editorial */}
+          <div className="lg:col-span-7 space-y-7 lg:pl-6">
+            <span className="text-xs font-bold uppercase tracking-[0.22em] text-luma-coral block">
               {t.home.commitment.title}
             </span>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white">
+            <h2 className="font-display text-4xl md:text-5xl font-semibold text-luma-ink leading-[1.08]">
               {t.home.commitment.subtitle}
             </h2>
-            <p className="text-tecvox-gray text-lg leading-relaxed">
+            <p className="text-luma-stone text-lg leading-relaxed max-w-2xl">
               {t.home.commitment.description}
             </p>
 
-            <div className="grid sm:grid-cols-2 gap-4 pt-4">
+            <ul className="border-t border-luma-line divide-y divide-luma-line">
               {features.map((feature, index) => (
-                <div key={index} className="flex items-center gap-3">
-                  <FaCheckCircle className="text-tecvox-blue-accent w-5 h-5 flex-shrink-0" />
-                  <span className="text-tecvox-gray-light">{feature}</span>
-                </div>
+                <li
+                  key={index}
+                  className="py-4 flex items-center gap-4 text-luma-ink font-medium"
+                >
+                  <span className="w-2.5 h-2.5 bg-luma-coral flex-shrink-0" />
+                  <span>{feature}</span>
+                </li>
               ))}
-            </div>
+            </ul>
 
-            <Link href="/planes-optimus" className="btn-primary inline-flex items-center gap-2 mt-4">
-              <FaArrowRight className="w-4 h-4" />
-              {t.home.commitment.cta}
-            </Link>
+            <div className="pt-2">
+              <Link
+                href="/planes-optimus"
+                className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.16em] text-luma-ink border-b-2 border-luma-coral pb-1.5 hover:text-luma-coral transition-colors group"
+              >
+                {t.home.commitment.cta}
+                <HiArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </Link>
+            </div>
           </div>
         </div>
       </div>

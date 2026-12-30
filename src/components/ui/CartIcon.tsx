@@ -2,17 +2,21 @@
 
 import React from 'react'
 import { useCart } from '@/contexts/CartContext'
-import { HiShoppingCart } from 'react-icons/hi'
+import { HiShoppingBag } from 'react-icons/hi'
 import Link from 'next/link'
 
 export default function CartIcon() {
   const { itemCount } = useCart()
 
   return (
-    <Link href="/carrito" className="relative inline-flex items-center justify-center">
-      <HiShoppingCart className="w-6 h-6 text-tecvox-blue-accent hover:text-tecvox-blue-pale transition-colors duration-300" />
+    <Link
+      href="/carrito"
+      aria-label="Cart"
+      className="relative w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-luma-white border border-luma-ink/20 inline-flex items-center justify-center text-luma-ink hover:border-luma-coral hover:text-luma-coral transition-colors duration-250"
+    >
+      <HiShoppingBag className="w-4 h-4 sm:w-[18px] sm:h-[18px]" />
       {itemCount > 0 && (
-        <span className="absolute -top-2 -right-2 bg-tecvox-blue text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center animate-fade-in-up">
+        <span className="absolute -top-1.5 -right-1.5 bg-luma-coral text-white text-[10px] font-bold rounded-full min-w-[18px] h-[18px] px-1 flex items-center justify-center border border-luma-paper">
           {itemCount}
         </span>
       )}

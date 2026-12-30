@@ -4,7 +4,8 @@ import React, { Suspense, useEffect, useState } from 'react'
 import Link from 'next/link'
 import { useLanguage } from '@/contexts/LanguageContext'
 import { useSearchParams } from 'next/navigation'
-import { FaCheckCircle, FaArrowRight, FaShoppingBag, FaReceipt } from 'react-icons/fa'
+import { FaCheck } from 'react-icons/fa'
+import { HiArrowUpRight } from 'react-icons/hi2'
 
 function CompraExitosaContent() {
   const { t, language } = useLanguage()
@@ -29,75 +30,87 @@ function CompraExitosaContent() {
   const displayTotal = new Intl.NumberFormat(urlCurrency === 'USD' ? 'en-US' : 'es-MX', {
     style: 'currency',
     currency: urlCurrency,
-    minimumFractionDigits: 2
+    minimumFractionDigits: 2,
   }).format(parseFloat(rawTotal))
 
   return (
-    <section className="min-h-screen pt-32 pb-16 bg-tecvox-black relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-tecvox-blue/10 to-transparent"></div>
-      <div className="absolute top-20 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-tecvox-blue/5 rounded-full blur-3xl"></div>
+    <section className="min-h-screen pt-32 pb-20 bg-luma-paper px-5">
+      <div className="max-w-2xl mx-auto">
+        {/* Indicador de pasos completados */}
+        <div className="flex items-center justify-center gap-4 text-[11px] font-bold uppercase tracking-[0.18em] mb-10">
+          <span className="text-luma-stone">01 {language === 'en' ? 'Cart' : 'Carrito'}</span>
+          <span className="text-luma-line">/</span>
+          <span className="text-luma-stone">02 {language === 'en' ? 'Checkout' : 'Pago'}</span>
+          <span className="text-luma-line">/</span>
+          <span className="text-luma-ink border-b-2 border-luma-coral pb-1">
+            03 {language === 'en' ? 'Confirmed' : 'Confirmado'}
+          </span>
+        </div>
 
-      <div className="max-w-2xl mx-auto px-4 relative z-10">
-        <div className="glass rounded-3xl p-8 md:p-12 text-center animate-fade-in-up">
-          {/* Icono de éxito */}
-          <div className="w-24 h-24 bg-gradient-to-br from-green-500 to-emerald-600 rounded-full flex items-center justify-center mx-auto mb-8 shadow-lg shadow-green-500/20">
-            <FaCheckCircle className="w-12 h-12 text-white" />
-          </div>
+        {/* Comprobante editorial */}
+        <div className="bg-luma-white border border-luma-ink/15 overflow-hidden animate-fade-in-up">
+          <div className="h-2 bg-luma-solar w-full" />
 
-          <h1 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            {t.success.title}
-          </h1>
-          <p className="text-xl text-tecvox-blue-accent font-semibold mb-4">
-            {t.success.subtitle}
-          </p>
-          <p className="text-tecvox-gray mb-8">
-            {t.success.description}
-          </p>
+          <div className="p-8 md:p-12 text-center">
+            <div className="w-16 h-16 rounded-full bg-luma-ink text-luma-solar flex items-center justify-center mx-auto mb-6">
+              <FaCheck className="w-7 h-7" />
+            </div>
 
-          {/* Recibo */}
-          <div className="bg-tecvox-darker rounded-2xl p-6 mb-8 text-left">
-            <h3 className="text-white font-bold text-lg mb-4 flex items-center gap-2">
-              <FaReceipt className="text-tecvox-blue-accent" />
-              {language === 'en' ? 'Receipt' : 'Recibo'}
-            </h3>
-            <div className="space-y-3">
-              <div className="flex justify-between">
-                <span className="text-tecvox-gray">{t.success.transaction}</span>
-                <span className="text-white font-mono text-sm">{transactionId}</span>
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-luma-coral mb-3">
+              DevLuma · {language === 'en' ? 'Order confirmed' : 'Compra confirmada'}
+            </p>
+            <h1 className="font-display text-4xl md:text-5xl font-semibold text-luma-ink mb-3">
+              {t.success.title}
+            </h1>
+            <p className="text-lg font-medium text-luma-pine mb-3">
+              {t.success.subtitle}
+            </p>
+            <p className="text-luma-stone text-sm md:text-base max-w-md mx-auto">
+              {t.success.description}
+            </p>
+
+            {/* Recibo tipo ticket */}
+            <div className="mt-10 bg-luma-paper border border-dashed border-luma-ink/30 p-6 md:p-7 text-left space-y-4">
+              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-luma-stone">
+                {language === 'en' ? 'Payment receipt' : 'Comprobante de pago'}
+              </p>
+
+              <div className="flex flex-wrap justify-between gap-2 text-sm border-b border-luma-line pb-3">
+                <span className="text-luma-stone">{t.success.transaction}</span>
+                <span className="font-mono font-semibold text-luma-ink">{transactionId}</span>
               </div>
-              <div className="flex justify-between">
-                <span className="text-tecvox-gray">{t.success.date}</span>
-                <span className="text-white">{date}</span>
+
+              <div className="flex flex-wrap justify-between gap-2 text-sm border-b border-luma-line pb-3">
+                <span className="text-luma-stone">{t.success.date}</span>
+                <span className="text-luma-ink font-medium">{date}</span>
               </div>
-              <div className="border-t border-tecvox-blue/20 pt-3 flex justify-between">
-                <span className="text-white font-bold">{t.success.total}</span>
-                <span className="text-tecvox-blue-accent font-bold text-xl">
-                  {/* Renderizamos el total exacto que se cobró */}
+
+              <div className="flex flex-wrap justify-between items-baseline gap-2 pt-1">
+                <span className="text-xs font-bold uppercase tracking-[0.18em] text-luma-ink">
+                  {t.success.total}
+                </span>
+                <span className="font-display text-2xl md:text-3xl font-semibold text-luma-coral">
                   {displayTotal} {urlCurrency}
                 </span>
               </div>
             </div>
-          </div>
-          
-          {/* Botones */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/" className="btn-primary inline-flex items-center justify-center gap-2">
-              <FaShoppingBag className="w-4 h-4" />
-              {t.success.cta}
-            </Link>
-            
+
+            <div className="mt-9">
+              <Link href="/" className="btn-luma-dark group">
+                {t.success.cta}
+                <HiArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </Link>
+            </div>
           </div>
         </div>
 
         {/* Soporte */}
-        <div className="text-center mt-8">
-          <p className="text-tecvox-gray text-sm">
-            {language === 'en' ? 'Need help? Contact us at' : '¿Necesitas ayuda? Contáctanos en'}{' '}
-            <a href="mailto:atencion@tecvox.com.mx" className="text-tecvox-blue-accent hover:underline">
-              atencion@tecvox.com.mx
-            </a>
-          </p>
-        </div>
+        <p className="text-center text-sm text-luma-stone mt-8">
+          {language === 'en' ? 'Questions about your order? Write to' : '¿Dudas sobre tu compra? Escríbenos a'}{' '}
+          <a href="mailto:hello@devluma.com.mx" className="font-semibold text-luma-ink border-b border-luma-coral hover:text-luma-coral transition-colors">
+            hello@devluma.com.mx
+          </a>
+        </p>
       </div>
     </section>
   )

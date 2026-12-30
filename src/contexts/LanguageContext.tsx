@@ -26,7 +26,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const [t, setT] = useState<TranslationDict>(dictionaries.es)
 
   useEffect(() => {
-    const savedLang = localStorage.getItem('tecvox-language') as Language | null
+    const savedLang = localStorage.getItem('devluma-language') as Language | null
     if (savedLang && (savedLang === 'es' || savedLang === 'en')) {
       setLanguageState(savedLang)
       setT(dictionaries[savedLang])
@@ -36,7 +36,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const setLanguage = useCallback((lang: Language) => {
     setLanguageState(lang)
     setT(dictionaries[lang])
-    localStorage.setItem('tecvox-language', lang)
+    localStorage.setItem('devluma-language', lang)
   }, [])
 
   const toggleLanguage = useCallback(() => {
